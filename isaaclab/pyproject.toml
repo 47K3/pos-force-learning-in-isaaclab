@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "b1-z1-isaaclab"
+version = "0.1.0"
+description = "Isaac Lab 2.3.x migration of Learning Force Control for Legged Manipulation."
+requires-python = ">=3.11"
+dependencies = ["gymnasium>=1.2,<1.3", "params-proto==2.10.9", "wandb>=0.15"]
+
+
+[tool.setuptools.packages.find]
+where = ["source/b1_z1_isaaclab"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

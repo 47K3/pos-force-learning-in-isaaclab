@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PublishConfigData" autoUpload="Always" serverName="root@183.147.142.40:30999 password" remoteFilesAllowedToDisappearOnAutoupload="false">
+    <serverData>
+      <paths name="root@183.147.142.40:30038 password">
+        <serverdata>
+          <mappings>
+            <mapping local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@183.147.142.40:30086 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/gpufree-data/original_lm" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@183.147.142.40:30261 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/gpufree-data/isaaclab_b1_z1" local="$PROJECT_DIR$/../lpisaaclab" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@183.147.142.40:30261 password (2)">
+        <serverdata>
+          <mappings>
+            <mapping local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@183.147.142.40:30999 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/root/gpufree-data/lc" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@183.147.142.40:31249 password">
+        <serverdata>
+          <mappings>
+            <mapping local="$PROJECT_DIR$" web="/" />
+          </mappings>
+        </serverdata>
+      </paths>
+      <paths name="root@183.147.142.40:31604 password">
+        <serverdata>
+          <mappings>
+            <mapping deploy="/tmp/pycharm_project_871" local="$PROJECT_DIR$" />
+          </mappings>
+        </serverdata>
+      </paths>
+    </serverData>
+    <option name="myAutoUpload" value="ALWAYS" />
+  </component>
+</project>
